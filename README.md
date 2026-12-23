@@ -2,5 +2,5 @@ The Biomass Harvest extension uses the same libraries as the Base Harvest extens
 
 Changes to this extension are governed by the [**Repository Rules**](https://sites.google.com/site/landismodel/developers) from the Technical Advisory Committee.
 
-Eric Gustafson is the custodian of this extension.
+Brian Sturtevant is the custodian of this extension.
 
